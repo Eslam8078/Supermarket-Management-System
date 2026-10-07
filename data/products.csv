@@ -1,0 +1,9 @@
+id,name,price,quantity,expiryDate,validityPeriod,active
+1001,Fresh Milk,65.0,40,2026-10-07,7 days,true
+1002,White Bread,35.0,60,2026-10-03,3 days,true
+1003,Basmati Rice,180.0,35,,12 months,true
+1004,Ground Coffee,240.0,25,,12 months,true
+1005,Orange Juice,95.0,30,2026-10-20,14 days,true
+1006,Bottled Water,10.0,120,,12 months,true
+1007,White Sugar,55.0,50,,12 months,true
+1008,Large Eggs,90.0,45,2026-10-12,14 days,true

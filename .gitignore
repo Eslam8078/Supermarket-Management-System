@@ -1,0 +1,27 @@
+# Build output
+/target/
+/out/
+*.class
+sources.txt
+
+# Runtime-generated files
+/data/receipts/
+/data/*.tmp
+
+# IDE metadata
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+.nb-gradle/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs / local runtime files
+*.log
+*.lck
